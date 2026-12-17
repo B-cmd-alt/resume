@@ -58,18 +58,18 @@ AI engineer who builds production AI systems end to end and measures their impac
 \name{Guzman Energy LLC\sep Data Engineer}\when{Feb 2024 - Feb 2025}
 \begin{itemize}
   \item \textbf{Data Pipelines:} Built 100+ pipelines bringing trading-desk data (SCADA, revenue-quality meters, nodal prices) into one governed BigQuery source of 3.5B+ rows used daily by 70+ people; 40+ have run 2 years unchanged.
-  \item \textbf{Production Reliability:} Built alerting that surfaces failures in under 1 minute; resolved \textasciitilde{}100 urgent data incidents a\nobreakspace{}year in \textasciitilde{}30 minutes on average.
+  \item \textbf{Production Reliability:} Built alerting that surfaces failures in under 1 minute across 100+ pipelines; resolved \textasciitilde{}100 urgent data incidents a\nobreakspace{}year in \textasciitilde{}30 minutes on average.
   \item \textbf{CI/CD \& Testing:} Ran CI/CD with automated code review across 237 Cloud Run services, with schema contract tests on every pipeline and partitioned tables to cap query cost.
 \end{itemize}
 
 \heading{PROJECTS}
 \name{Self-Evolving Pipeline Agent}\sep Autonomous Data Pipeline Repair\when{\href{https://b-cmd-alt.github.io/pipelineagent/}{Live Dashboard}\sep\href{https://github.com/B-cmd-alt/pipelineagent}{Code}}
 \begin{itemize}
-  \item Built an open-source AI agent that checks 8 live data feeds every hour, fixes what it can through tested pull requests, and escalates to a person what it cannot; handled 3 of 3 injected failures correctly for under \$2/month.
+  \item Built an open-source AI agent that repairs broken data pipelines on 8 live feeds through gated pull requests, proven by weekly fault injection: 9 of 9 faults detected, 0 wrong fixes merged, backed by 108 tests and 11 replay evals.
 \end{itemize}
 \name{Memory System Benchmark}\sep Open Evaluation of Agent Memory\when{\href{https://memory-evaluator-862698383291.us-central1.run.app}{Live Demo}\sep\href{https://github.com/B-cmd-alt/memory-evaluator}{Code}}
 \begin{itemize}
-  \item Compared 11 memory systems for AI agents (Mem0, Zep/Graphiti, GraphRAG, A-MEM; same model, embedder, calibrated LLM judge): none clearly beats simply giving the model the full context, while write cost varies 39x.
+  \item Benchmarked 11 memory systems for AI agents (Mem0, Zep/Graphiti, GraphRAG, A-MEM) in 66 controlled runs; its LLM judge accepted 0 of 1,100+ decoy answers. None clearly beats full context, while write cost varies 39x.
 \end{itemize}
 
 \heading{SKILLS}
